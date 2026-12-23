@@ -7,7 +7,7 @@ cask "keepawake" do
   desc "Lightweight macOS menu bar app to keep your Mac awake"
   homepage "https://github.com/postdare/KeepAwake"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "KeepAwake.app"
 end
